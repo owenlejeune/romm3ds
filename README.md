@@ -4,6 +4,8 @@
 
 It automatically detects installed Nintendo 3DS and CIA games (SD/Cartridge/NAND), along with standalone ROMs from any ROM directories and subdirectories on your SD card, compares save timestamps with your RomM server, and syncs progress seamlessly.
 
+**Important note:** unfortunately my 3DS has broken and I no longer have hardware to test this project, so development will be going on pause
+
 ---
 
 ## Features
